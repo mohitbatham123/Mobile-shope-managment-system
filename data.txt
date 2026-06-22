@@ -1,0 +1,4 @@
+1,samsung galaxy s8,42000,100,
+3,samsung galaxy s10,60000,40,
+4,samsung galaxy s22,100000,10,
+2,pocco m3 pro,20000,20,
